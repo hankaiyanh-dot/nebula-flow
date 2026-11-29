@@ -18,6 +18,15 @@ The original v1.5.0 production project and local diagnostic evidence are preserv
 
 Publication status and tested scope are recorded separately in `docs/RELEASE-STATUS.md`. No blanket claim of compatibility with all devices.
 
+## v1.6.0 local analytics candidate
+
+The current development branch `feature/local-analytics-v1.6.0` contains a candidate dashboard for browser-local usage and rendering diagnostics. Its scope includes active time, sessions, scene preferences, interactions, particle lifecycle counts, frame-time percentiles, and JSON/CSV export.
+
+- **Privacy model:** data is stored in this browser's `localStorage`; the inspected analytics implementation contains no `fetch`, `XMLHttpRequest`, `sendBeacon` or `WebSocket` call. This is a static inspection, not a complete security audit.
+- **Wallpaper Engine:** its native mode is intended to keep the web analytics interface disabled.
+- **Review:** tracked in [Draft PR #1](https://github.com/hankaiyanh-dot/nebula-flow/pull/1).
+- **Release gate:** Chrome, Edge, Safari, physical mobile and Wallpaper Engine manual regression remain outstanding. The candidate is not merged or published.
+
 ## License
 
 No repository-wide `LICENSE` file is currently present. Public visibility does not itself grant permission to reuse, modify or redistribute the source. A license should be chosen explicitly before inviting broad third-party reuse.
